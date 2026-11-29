@@ -41,6 +41,8 @@ static void generate(int x,int y){
     }
 }
 
+
+
 int main ()
 {
 
